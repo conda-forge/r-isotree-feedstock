@@ -3,7 +3,7 @@
 
 package:
   name: r-isotree
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 794cefd0b8d29caf4d1bea6002774a20f6ebd3900cd1354ff64d8a044dec91eb
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
